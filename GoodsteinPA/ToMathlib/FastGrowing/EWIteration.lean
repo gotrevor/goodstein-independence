@@ -217,7 +217,8 @@ theorem Nlog_finite_fiber (K : ℕ) : {o : ONote | NF o ∧ Nlog o ≤ K}.Finite
                   a, ⟨hbel.snd, by omega⟩, rfl⟩
           apply Set.Finite.subset _ hcov
           refine Set.Finite.insert 0 ?_
-          refine Set.Finite.biUnion (ihK.subset (fun e he => he.1)) ?_
+          refine Set.Finite.biUnion
+            (ihK.subset (fun e he => by rw [Set.mem_ofPred_eq] at he; exact he.1)) ?_
           rintro e ⟨⟨_, _⟩, hlt⟩
           refine Set.Finite.biUnion (finite_pnat_coe_lt _) ?_
           intro n _

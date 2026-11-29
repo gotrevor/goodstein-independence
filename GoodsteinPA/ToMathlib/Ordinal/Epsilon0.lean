@@ -9,7 +9,8 @@ bijection (`natCode`) is constructed from a structural `Encodable ONote` instanc
 -/
 module
 
-public import AlphaCentauri.ToMathlib.ONote.Epsilon0
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Epsilon0
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Coding
 public import GoodsteinPA.ToMathlib.Ordinal.WellFoundedRank
 
 @[expose] public section

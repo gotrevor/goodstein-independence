@@ -4,6 +4,7 @@
 module
 
 public import GoodsteinPA.ToMathlib.Goodstein.Domination.Sequence
+public import Mathlib.Tactic.Positivity
 
 @[expose] public section
 

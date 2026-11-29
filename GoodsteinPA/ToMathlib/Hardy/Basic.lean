@@ -10,7 +10,7 @@ characterization lemmas, monotonicity, and closed forms.
 -/
 module
 
-public import AlphaCentauri.ToMathlib.ONote.Hardy
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Hardy
 public import GoodsteinPA.ToMathlib.FastGrowing.Epsilon0
 
 @[expose] public section

@@ -5,7 +5,7 @@
 -/
 module
 
-public import AlphaCentauri.ToMathlib.ONote.FastGrowing
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.FastGrowing
 
 @[expose] public section
 

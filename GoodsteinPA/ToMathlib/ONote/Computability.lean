@@ -14,8 +14,9 @@ itself primitive recursive, so `Cnat` is too (`primrec_Cnat`).
 -/
 module
 
-public import AlphaCentauri.ToMathlib.ONote.Computability
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Computability
 public import GoodsteinPA.ToMathlib.Ordinal.Epsilon0
+public import Lean.LibrarySuggestions.Default
 public meta import GoodsteinPA.ToMathlib.Ordinal.Epsilon0 -- shake: keep
 
 @[expose] public section
