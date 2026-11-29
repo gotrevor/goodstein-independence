@@ -7,6 +7,7 @@ module
 
 public import GoodsteinPA.ToMathlib.Hardy.Comparison
 import Mathlib.Tactic.Ring.RingNF
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

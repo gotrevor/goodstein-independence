@@ -6,6 +6,7 @@
 module
 
 public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.FastGrowing
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

@@ -9,6 +9,8 @@ module
 
 public import GoodsteinPA.ToMathlib.Ordinal.Bounds
 public import GoodsteinPA.Zinfty.Inversion
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

@@ -11,6 +11,9 @@ public import Mathlib.Data.Set.Finite.Lattice
 public import Mathlib.Order.Interval.Finset.Nat
 public import Mathlib.Tactic.Ring
 public import GoodsteinPA.ToMathlib.Hardy.Comparison
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

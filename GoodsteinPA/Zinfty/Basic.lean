@@ -16,6 +16,8 @@ public import Foundation.FirstOrder.Incompleteness.Second
 public import Mathlib.SetTheory.Ordinal.Veblen
 public import Mathlib.Data.ENat.Lattice
 public import GoodsteinPA.ToFoundation.Numeral
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 

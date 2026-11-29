@@ -5,6 +5,9 @@ module
 
 public import GoodsteinPA.ToMathlib.Goodstein.Domination.Sequence
 public import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

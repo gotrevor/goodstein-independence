@@ -1,6 +1,8 @@
 module
 
 public import GoodsteinPA.Zef2TC.Readoff
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

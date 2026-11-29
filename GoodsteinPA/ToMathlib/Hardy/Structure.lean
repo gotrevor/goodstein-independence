@@ -6,6 +6,7 @@
 module
 
 public import GoodsteinPA.ToMathlib.Hardy.Basic
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

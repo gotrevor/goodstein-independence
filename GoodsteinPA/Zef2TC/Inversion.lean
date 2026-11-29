@@ -1,6 +1,7 @@
 module
 
 public import GoodsteinPA.Zef2TC.Basic
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

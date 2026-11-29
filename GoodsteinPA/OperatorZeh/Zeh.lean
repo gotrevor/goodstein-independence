@@ -1,6 +1,7 @@
 module
 
 public import GoodsteinPA.OperatorZeh.Operator
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

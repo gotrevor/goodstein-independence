@@ -9,6 +9,7 @@ or the cut rank.
 module
 
 public import GoodsteinPA.Zinfty.Basic
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

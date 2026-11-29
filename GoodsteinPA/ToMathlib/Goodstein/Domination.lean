@@ -4,6 +4,8 @@
 module
 
 public import GoodsteinPA.ToMathlib.Goodstein.Domination.BaseCases
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

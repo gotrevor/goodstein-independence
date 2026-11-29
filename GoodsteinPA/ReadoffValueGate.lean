@@ -3,6 +3,7 @@ module
 public import GoodsteinPA.OperatorZef2.GateArith
 public import GoodsteinPA.OperatorZef2.Rank0
 import Std.Tactic.BVDecide.Normalize.Prop
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import GoodsteinPA.OperatorZinfty.InductionLeaf
 public import GoodsteinPA.ToMathlib.FastGrowing.EWIteration
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

@@ -11,6 +11,7 @@ module
 
 public import GoodsteinPA.Zinfty.Cut
 public import GoodsteinPA.ToFoundation.Subst
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

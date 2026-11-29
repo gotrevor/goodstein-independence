@@ -9,6 +9,7 @@ module
 public import Mathlib.Data.Fintype.Pigeonhole
 public import Mathlib.Order.Interval.Set.Infinite
 public import Mathlib.Order.Lattice.Nat
+import Mathlib.Tactic.TypeStar
 
 @[expose] public section
 

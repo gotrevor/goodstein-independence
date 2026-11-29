@@ -3,6 +3,9 @@ module
 public import GoodsteinPA.OperatorZeh.Cut
 public import GoodsteinPA.OperatorZeh.Readoff
 public import GoodsteinPA.OperatorZeh.Examples
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

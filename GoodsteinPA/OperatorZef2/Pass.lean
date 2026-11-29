@@ -2,6 +2,8 @@ module
 
 public import GoodsteinPA.OperatorZef2.GateArith
 public import GoodsteinPA.OperatorZef2.CutStep
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 

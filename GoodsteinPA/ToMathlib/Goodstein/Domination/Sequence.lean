@@ -5,6 +5,7 @@ module
 
 public import AlphaCentauri.ToMathlib.Goodstein
 public import GoodsteinPA.ToMathlib.Hardy.Comparison
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

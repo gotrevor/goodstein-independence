@@ -7,6 +7,8 @@ module
 
 public import GoodsteinPA.ToMathlib.Hardy.Structure
 public import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

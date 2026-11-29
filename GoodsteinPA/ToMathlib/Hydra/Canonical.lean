@@ -10,6 +10,7 @@ public import GoodsteinPA.ToMathlib.Hydra.Statement
 public meta import GoodsteinPA.ToMathlib.Hydra.Ordinal
 public meta import GoodsteinPA.ToMathlib.Hydra.Statement
 public import GoodsteinPA.ToMathlib.Hydra.Ordinal
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

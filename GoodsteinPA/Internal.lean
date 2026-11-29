@@ -14,6 +14,9 @@ module
 
 public import Foundation.FirstOrder.Arithmetic.HFS
 public import GoodsteinPA.ToMathlib.Goodstein.Domination
+import Aesop.Main
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

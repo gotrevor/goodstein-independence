@@ -2,6 +2,7 @@ module
 
 public import GoodsteinPA.OperatorZef2.Basic
 import Std.Tactic.BVDecide.Normalize.Prop
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

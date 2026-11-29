@@ -9,6 +9,7 @@ module
 public import GoodsteinPA.ToMathlib.Hydra.Basic
 public import Mathlib.SetTheory.Ordinal.Notation
 public import Mathlib.Tactic.Order
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

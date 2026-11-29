@@ -1,6 +1,7 @@
 module
 
 public import GoodsteinPA.Zef2TC.Pass
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 

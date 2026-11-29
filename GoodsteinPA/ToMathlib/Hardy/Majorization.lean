@@ -1,6 +1,9 @@
 module
 
 public import GoodsteinPA.ToMathlib.FastGrowing.EWIteration
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

@@ -12,6 +12,9 @@ module
 
 public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Hardy
 public import GoodsteinPA.ToMathlib.FastGrowing.Epsilon0
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

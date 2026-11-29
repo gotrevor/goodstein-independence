@@ -8,6 +8,7 @@ module
 
 public import GoodsteinPA.Zef2TC.Wainer
 public import GoodsteinPA.ToMathlib.Hardy.Majorization
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

@@ -2,6 +2,7 @@ module
 
 public import GoodsteinPA.Zef2TC.SuccInd
 public import GoodsteinPA.Zef2TC.Inversion
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

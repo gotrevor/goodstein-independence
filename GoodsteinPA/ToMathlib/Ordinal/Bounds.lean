@@ -11,6 +11,7 @@ survive below.
 module
 
 public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Bounds
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

@@ -26,6 +26,8 @@ module
 
 public import GoodsteinPA.OperatorZinfty.InductionLeaf
 public import GoodsteinPA.ToMathlib.FastGrowing.EWIteration
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 
