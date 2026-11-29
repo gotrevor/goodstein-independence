@@ -8,6 +8,7 @@ sanity check that the two connect correctly.
 module
 
 public import GoodsteinPA.Zinfty.Embedding
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

@@ -4,6 +4,8 @@
 module
 
 public import GoodsteinPA.ToMathlib.Goodstein.Domination.Growth
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

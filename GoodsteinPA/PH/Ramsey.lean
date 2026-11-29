@@ -9,6 +9,7 @@ module
 public import Mathlib.Data.Fintype.Pigeonhole
 public import Mathlib.Order.Interval.Set.Infinite
 public import Mathlib.Order.Lattice.Nat
+import Mathlib.Tactic.TypeStar
 
 @[expose] public section
 
@@ -38,8 +39,9 @@ theorem infinite_ramsey {β : Type*} [Finite β] :
         ∀ s : Finset ℕ, (↑s : Set ℕ) ⊆ T'.1 → s.card = e → c (insert (sInf T.1) s) = b := by
       intro T
       have hinf : (T.1 ∩ Ioi (sInf T.1)).Infinite :=
-        (T.2.sdiff (finite_Iic (sInf T.1))).mono fun y hy =>
-          ⟨hy.1, lt_of_not_ge (by simpa using hy.2)⟩
+        (T.2.sdiff (finite_Iic (sInf T.1))).mono fun y hy => by
+          rw [Set.mem_sdiff] at hy
+          exact Set.mem_inter hy.1 (Set.mem_Ioi.2 (lt_of_not_ge (by simpa using hy.2)))
       obtain ⟨H, hH, hHi, b, hb⟩ :=
         infinite_ramsey e (fun s => c (insert (sInf T.1) s)) _ hinf
       exact ⟨⟨H, hHi⟩, b, hH, hb⟩

@@ -3,6 +3,7 @@ module
 public import GoodsteinPA.OperatorZef2.GateArith
 public import GoodsteinPA.OperatorZef2.Rank0
 import Std.Tactic.BVDecide.Normalize.Prop
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 
@@ -388,7 +389,7 @@ theorem sigma1_all_inv {χ : ArithmeticSemiformula ℕ 1}
   generalize hq : Semiformula.all χ = ψ at H
   cases H <;> try simp [FFL.FirstOrder.ball, FFL.FirstOrder.bexs] at hq
   case bounded hcl =>
-    cases hcl <;> try simp [FFL.FirstOrder.ball, FFL.FirstOrder.bexs] at hq
+    cases hcl <;> simp [FFL.FirstOrder.ball, FFL.FirstOrder.bexs] at hq
     case ball R' hRm φ' t' hpos hp =>
       refine ⟨t', φ', hpos, ?_, ?_⟩
       · rw [hR hRm] at hq

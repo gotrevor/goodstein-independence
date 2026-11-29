@@ -8,6 +8,8 @@ substitution, depending only on Foundation's own API (`Rew`/`Semiterm`/`Semiform
 module
 
 public import GoodsteinPA.ToFoundation.Numeral
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

@@ -4,13 +4,14 @@
 General `Ordinal` facts about `ω`-exponentiation, `+`, `max`, and `⨆`, used by the `Z_∞`
 cut-elimination bounds but independent of that development.
 
-Most of this file now lives in `AlphaCentauri.ToMathlib.Ordinal.Bounds` (including the `ω`-tower
+Most of this file now lives in `AlphaCentauri.ToMathlib.SetTheory.Ordinal.Bounds` (including the `ω`-tower
 `Ordinal.omegaTower`), which is re-exported here; only the lemmas AlphaCentauri does not carry
 survive below.
 -/
 module
 
-public import AlphaCentauri.ToMathlib.Ordinal.Bounds
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Bounds
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 
@@ -33,6 +34,18 @@ lemma opow_lt_opow_succ_of_le_max {a b x : Ordinal} (hx : x ≤ max (ω ^ a) (ω
       ((le_max_left a b).trans_lt (lt_add_of_pos_right _ one_pos)))
     ((opow_lt_opow_iff_right one_lt_omega0).mpr
       ((le_max_right a b).trans_lt (lt_add_of_pos_right _ one_pos))))
+
+/-- `max (ω^a) (ω^b) + 1 + 1 ≤ ω^(max a b + 1)`. -/
+lemma max_opow_add_two_le (a b : Ordinal) : max (ω ^ a) (ω ^ b) + 1 + 1 ≤ ω ^ (max a b + 1) :=
+  (add_one_lt_omega0_opow (zero_lt_add_one _)
+    (add_one_lt_omega0_opow (zero_lt_add_one _) (opow_lt_opow_succ_of_le_max le_rfl))).le
+
+/-- `ω^a + ω^b + 1 ≤ ω^(max a b + 1)`. -/
+lemma opow_add_opow_add_one_le (a b : Ordinal) : ω ^ a + ω ^ b + 1 ≤ ω ^ (max a b + 1) :=
+  (add_one_lt_omega0_opow (zero_lt_add_one _)
+    (add_lt_omega0_opow
+      ((opow_lt_opow_iff_right one_lt_omega0).mpr ((le_max_left a b).trans_lt (lt_add_one _)))
+      ((opow_lt_opow_iff_right one_lt_omega0).mpr ((le_max_right a b).trans_lt (lt_add_one _))))).le
 
 /-- `ω^a + 1 ≤ ω^(a+1)`. -/
 lemma opow_add_one_le' : ω ^ a + 1 ≤ ω ^ (a + 1) := by

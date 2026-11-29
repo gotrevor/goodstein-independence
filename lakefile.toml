@@ -7,11 +7,11 @@ name = "GoodsteinPA"
 [[require]]
 name = "Foundation"
 git = "https://github.com/FormalizedFormalLogic/Foundation.git"
-rev = "33f9f6859650a440dad9fd14aaa300553ba65e44"
+rev = "2272a83a169fff93513f906b2aa7b7277ed85e5a"
 
 # FFL's AlphaCentauri (Foundation-based results library).  Shared definitions live there; g-i
 # imports them rather than keeping its own copies.  Its Foundation pin and ours must agree.
 [[require]]
 name = "AlphaCentauri"
 git = "https://github.com/FormalizedFormalLogic/AlphaCentauri.git"
-rev = "main"
+rev = "3bf2755caf9999402c2c7486a8b2e684652aed81"

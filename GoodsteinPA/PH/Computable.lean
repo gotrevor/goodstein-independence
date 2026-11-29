@@ -10,6 +10,7 @@ public import GoodsteinPA.PH.Statement
 public import GoodsteinPA.ToMathlib.Goodstein.Computability
 public import Mathlib.Combinatorics.Colex
 public import Foundation.FirstOrder.Arithmetic.R0.Representation
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

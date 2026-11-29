@@ -7,6 +7,7 @@ module
 
 public import GoodsteinPA.HydraLowerBound
 public import GoodsteinPA.HydraIndependence
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

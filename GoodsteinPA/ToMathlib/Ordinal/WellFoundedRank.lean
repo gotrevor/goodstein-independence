@@ -8,6 +8,8 @@ For a well-founded relation `lt` on a type `α`:
 module
 
 public import Mathlib.SetTheory.Ordinal.Rank
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.TypeStar
 
 @[expose] public section
 

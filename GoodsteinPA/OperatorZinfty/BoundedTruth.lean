@@ -1,6 +1,7 @@
 module
 
 public import GoodsteinPA.OperatorZinfty.Embedding
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

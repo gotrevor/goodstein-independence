@@ -13,6 +13,8 @@ substitution operation and AlphaCentauri carries neither, so they stay here.
 module
 
 public import Foundation.FirstOrder.Arithmetic.Bootstrapping.Syntax.Formula.Functions
+import Aesop.Main
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

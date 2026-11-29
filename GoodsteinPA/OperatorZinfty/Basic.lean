@@ -33,6 +33,7 @@ module
 public import Foundation.FirstOrder.Incompleteness.Second
 public import GoodsteinPA.ToMathlib.Hardy.Comparison
 public import GoodsteinPA.ToFoundation.Numeral
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

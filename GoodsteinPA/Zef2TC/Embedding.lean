@@ -2,6 +2,7 @@ module
 
 public import GoodsteinPA.Zef2TC.SuccInd
 public import GoodsteinPA.Zef2TC.Inversion
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 
@@ -41,7 +42,7 @@ downstream pass/read-off pipeline is undisturbed. -/
 (`budgetedEmbedsV3_succInd`). -/
 lemma budgetedEmbedsV3_axm (σ : ArithmeticSentence) (hσ : σ ∈ (𝗣𝗔 : ArithmeticTheory))
     (hΓ : (↑σ : ArithmeticFormula ℕ) ∈ Γ) : BudgetedEmbedsV3 Γ := by
-  have hsplit : σ ∈ (𝗣𝗔⁻ : ArithmeticTheory) ∨ σ ∈ Arithmetic.InductionScheme ℒₒᵣ Set.univ := by
+  have hsplit : σ ∈ (𝗣𝗔⁻ : ArithmeticTheory) ∨ σ ∈ Arithmetic.InductionScheme ℒₒᵣ (fun _ ↦ True) := by
     simpa [Arithmetic.Peano, Set.mem_union] using hσ
   rcases hsplit with h | h
   · exact budgetedEmbedsV3_axm_PAminus σ h hΓ

@@ -7,6 +7,8 @@ Authors: Trevor Morris
 module
 
 public import GoodsteinPA.PH.LB.Cnf
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

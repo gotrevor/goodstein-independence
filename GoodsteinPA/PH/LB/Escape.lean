@@ -9,6 +9,7 @@ module
 public import GoodsteinPA.PH.LB.Bad
 public import GoodsteinPA.PH.Independence
 public import GoodsteinPA.HydraEscape
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

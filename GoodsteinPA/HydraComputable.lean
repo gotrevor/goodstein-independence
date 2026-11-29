@@ -7,6 +7,7 @@ module
 
 public import GoodsteinPA.ToMathlib.ONote.Computability
 public import GoodsteinPA.HydraEscape
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

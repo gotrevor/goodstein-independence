@@ -6,6 +6,7 @@
 module
 
 public import GoodsteinPA.ToMathlib.Hardy.Basic
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 
@@ -143,6 +144,12 @@ lemma hardy_oadd0 (p : ℕ+) (y : ℕ) : hardy (oadd 0 p 0) y = y + (p : ℕ) :=
   obtain ⟨k, rfl⟩ : ∃ k : ℕ, p = k.succPNat := ⟨p.natPred, (PNat.succPNat_natPred p).symm⟩
   rw [show oadd 0 k.succPNat 0 = ofNat (k + 1) from (ofNat_succ k).symm, hardy_ofNat,
     Nat.succPNat_coe]
+
+/-- `oadd e p 0` represents `ω^e · p`. -/
+lemma hardy_single_coeff (e : ONote) (he : e ≠ 0) (p : ℕ+) (x : ℕ) :
+    hardy (oadd e p 0) x = (hardy (oadd e 1 0))^[(p : ℕ)] x := by
+  obtain ⟨k, rfl⟩ : ∃ k : ℕ, p = k.succPNat := ⟨p.natPred, (PNat.succPNat_natPred p).symm⟩
+  rw [hardy_oadd_coeff e he k x, Nat.succPNat_coe]
 
 /-- Coefficient additivity at a single term (`e ≠ 0`): `H_{ω^e·(m+n)}(x) = H_{ω^e·m}(H_{ω^e·n}(x))`. -/
 lemma hardy_coeff_add (e : ONote) (he : e ≠ 0) (m n : ℕ+) (x : ℕ) :

@@ -14,9 +14,15 @@ itself primitive recursive, so `Cnat` is too (`primrec_Cnat`).
 -/
 module
 
-public import AlphaCentauri.ToMathlib.ONote.Computability
+public import AlphaCentauri.ToMathlib.SetTheory.Ordinal.Notation.Computability
 public import GoodsteinPA.ToMathlib.Ordinal.Epsilon0
+public import Lean.LibrarySuggestions.Default
 public meta import GoodsteinPA.ToMathlib.Ordinal.Epsilon0 -- shake: keep
+import Aesop.Frontend.Tactic
+import Aesop.Main
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

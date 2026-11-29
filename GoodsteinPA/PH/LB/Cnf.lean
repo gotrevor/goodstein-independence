@@ -7,6 +7,8 @@ Authors: Trevor Morris
 module
 
 public import GoodsteinPA.ToMathlib.Hardy.Basic
+import Mathlib.Tactic.Linter.HaveILetI
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 
@@ -289,7 +291,8 @@ theorem chain_len_le_rnorm {β : ℕ → ONote} {ℓ c : ℕ} (hβ : Chain β �
       intro i hi
       have := hχ i hi
       unfold chi3 at this
-      split_ifs at this with h1 h2 <;> first | exact h1 | omega
+      split_ifs at this with h1 h2
+      exact h1
     have hacc : ∀ i, i + 1 ≤ ℓ → dIdx (β i) (β (i + 1)) + i ≤ dIdx (β 0) (β 1) := by
       intro i
       induction i with

@@ -6,7 +6,10 @@ Authors: Trevor Morris
 
 module
 
-public import Foundation.FirstOrder.Incompleteness.Definability
+public import Foundation.FirstOrder.Incompleteness.First
+public import Foundation.FirstOrder.Incompleteness.Second
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 
@@ -234,17 +237,17 @@ first-order formula.  `𝗣𝗔` has the induction scheme for every formula, so 
 hierarchy hypothesis — that is what makes headline 3 work for all `φ`. -/
 lemma model_order_induction (φ : Semisentence ℒₒᵣ 1)
     (ind : ∀ x : V, (∀ y < x, V ⊧/![y] φ) → V ⊧/![x] φ) : ∀ x : V, V ⊧/![x] φ := by
-  haveI : V↓[ℒₒᵣ] ⊧* InductionScheme ℒₒᵣ Set.univ := models_of_subtheory (U := 𝗣𝗔) inferInstance
+  haveI : V↓[ℒₒᵣ] ⊧* InductionScheme ℒₒᵣ (fun _ ↦ True) := models_of_subtheory (U := 𝗣𝗔) inferInstance
   haveI : V↓[ℒₒᵣ] ⊧* 𝗣𝗔⁻ := models_of_subtheory (U := 𝗣𝗔) inferInstance
   suffices h : ∀ x : V, ∀ y < x, V ⊧/![y] φ by
     intro x; exact h (x + 1) x (by simp)
   have hP : ∃ e : ℕ → V, ∃ ψ : ArithmeticSemiformula ℕ 1,
-      (Set.univ : ArithmeticSemiformula ℕ 1 → Prop) ψ ∧
+      (fun _ ↦ True : ArithmeticSemiformula ℕ 1 → Prop) ψ ∧
       ∀ x : V, (∀ y < x, V ⊧/![y] φ) ↔ ψ.Eval ![x] e := by
     refine ⟨fun _ ↦ 0, “x. ∀ y < x, !(Rew.emb ▹ φ) y”, trivial, ?_⟩
     intro z
     simp
-  refine InductionScheme.succ_induction (C := Set.univ) hP ?_ ?_
+  refine InductionScheme.succ_induction (C := fun _ ↦ True) hP ?_ ?_
   · simp
   · intro x IH y hxy
     rcases show y < x ∨ y = x from lt_or_eq_of_le (le_iff_lt_succ.mpr hxy) with (lt | rfl)

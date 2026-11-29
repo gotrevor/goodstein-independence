@@ -3,6 +3,7 @@ module
 public import GoodsteinPA.OperatorZeh.Cut
 public import GoodsteinPA.OperatorZeh.Readoff
 public import GoodsteinPA.OperatorZeh.Examples
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

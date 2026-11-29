@@ -26,6 +26,8 @@ module
 
 public import GoodsteinPA.OperatorZinfty.InductionLeaf
 public import GoodsteinPA.ToMathlib.FastGrowing.EWIteration
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 
@@ -167,7 +169,7 @@ lemma oaddZero_mem {S} {ε} (hε : ε.NF) (hεS : Cl S ε) (n : ℕ+) :
             Nat.cast_one, add_zero, mul_one]
           have hc : (((k + 1).succ : ℕ) : Ordinal) = ((k.succ : ℕ) : Ordinal) + 1 := by
             push_cast
-            try rfl
+            rfl
           rw [hc, mul_add, mul_one]
         exact hsum ▸ Cl.add ih (Cl.expTower hεS)
   have h := key n.natPred

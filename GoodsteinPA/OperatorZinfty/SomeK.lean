@@ -2,6 +2,7 @@ module
 
 public import GoodsteinPA.OperatorZinfty.Cut
 public import GoodsteinPA.OperatorZinfty.BoundedTruth
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

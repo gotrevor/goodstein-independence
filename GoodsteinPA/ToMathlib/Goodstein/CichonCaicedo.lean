@@ -16,6 +16,7 @@ Caicedo lower bound with additive slack `2`) and a successor-gap lemma
 module
 
 public import GoodsteinPA.ToMathlib.Goodstein.Domination
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

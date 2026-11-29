@@ -1,6 +1,8 @@
 module
 
 public import GoodsteinPA.Zef2TC.CutStep
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 

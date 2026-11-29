@@ -1,6 +1,8 @@
 module
 
 public import GoodsteinPA.Zef2TC.EmbedV3
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 

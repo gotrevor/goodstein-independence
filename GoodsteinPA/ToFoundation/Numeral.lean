@@ -7,6 +7,7 @@ The shared numeral shorthand `nm n = (Semiterm.Operator.numeral ℒₒᵣ n).con
 module
 
 public import Foundation.FirstOrder.Arithmetic.HFS
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

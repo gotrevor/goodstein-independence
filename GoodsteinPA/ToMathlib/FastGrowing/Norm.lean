@@ -6,6 +6,8 @@
 module
 
 public import GoodsteinPA.ToMathlib.FastGrowing.Basic
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.HaveILetI
 
 @[expose] public section
 

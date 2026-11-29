@@ -5,6 +5,7 @@ public import GoodsteinPA.ToMathlib.Hardy.Gexp
 public import GoodsteinPA.Encoding
 public import GoodsteinPA.ToFoundation.Subst
 public import GoodsteinPA.ReadoffValueGate
+import Mathlib.Tactic.Lemma
 
 @[expose] public section
 

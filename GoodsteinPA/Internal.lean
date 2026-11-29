@@ -14,6 +14,9 @@ module
 
 public import Foundation.FirstOrder.Arithmetic.HFS
 public import GoodsteinPA.ToMathlib.Goodstein.Domination
+import Aesop.Main
+import Mathlib.Tactic.Lemma
+import Mathlib.Tactic.Linter.Style
 
 @[expose] public section
 
@@ -78,7 +81,7 @@ instance ipow_defined : 𝚺ᴬ₁-Function₂ (ipow : V → V → V) via ipowDe
 
 instance ipow_definable : 𝚺ᴬ₁-Function₂ (ipow : V → V → V) := ipow_defined.to_definable
 
-instance ipow_definable' (Γ) : Γᴬ-[m + 1]-Function₂ (ipow : V → V → V) := ipow_definable.of_sigmaOne
+instance ipow_definable' (Γ) : Γᴬ_[m + 1]-Function₂ (ipow : V → V → V) := ipow_definable.of_sigmaOne
 
 end
 
@@ -246,7 +249,7 @@ lemma ilog_exists_unique (b n : V) :
     -- least `y` with `n < b^y`; the logarithm is its predecessor.
     have hP : 𝚺ᴬ₁-Predicate (fun e => n < ipow b e) := by definability
     have hex : n < ipow b (n + 1) := lt_ipow_succ hb n
-    obtain ⟨y, hy, hmin⟩ := InductionOnBroadHierarchy.least_number 𝚺 1 hP hex
+    obtain ⟨y, hy, hmin⟩ := InductionOnHierarchy.least_number 𝚺 1 hP hex
     have hy0 : y ≠ 0 := by
       rintro rfl; simp only [ipow_zero] at hy
       exact absurd (lt_one_iff_eq_zero.mp hy) (pos_iff_ne_zero.mp hpos)
@@ -324,7 +327,7 @@ instance ilog_defined : 𝚺ᴬ₁-Function₂ (ilog : V → V → V) via ilogDe
 
 instance ilog_definable : 𝚺ᴬ₁-Function₂ (ilog : V → V → V) := ilog_defined.to_definable
 
-instance ilog_definable' (Γ) : Γᴬ-[m + 1]-Function₂ (ilog : V → V → V) := ilog_definable.of_sigmaOne
+instance ilog_definable' (Γ) : Γᴬ_[m + 1]-Function₂ (ilog : V → V → V) := ilog_definable.of_sigmaOne
 
 end
 
@@ -408,7 +411,7 @@ instance ibumpTable_defined : 𝚺ᴬ₁-Function₂ (ibumpTable : V → V → V
 
 instance ibumpTable_definable : 𝚺ᴬ₁-Function₂ (ibumpTable : V → V → V) := ibumpTable_defined.to_definable
 
-instance ibumpTable_definable' (Γ) : Γᴬ-[m + 1]-Function₂ (ibumpTable : V → V → V) :=
+instance ibumpTable_definable' (Γ) : Γᴬ_[m + 1]-Function₂ (ibumpTable : V → V → V) :=
   ibumpTable_definable.of_sigmaOne
 
 def _root_.FFL.FirstOrder.Arithmetic.ibumpDef : 𝚺ᴬ₁.Semisentence 3 := .mkSigma
@@ -419,7 +422,7 @@ instance ibump_defined : 𝚺ᴬ₁-Function₂ (ibump : V → V → V) via ibum
 
 instance ibump_definable : 𝚺ᴬ₁-Function₂ (ibump : V → V → V) := ibump_defined.to_definable
 
-instance ibump_definable' (Γ) : Γᴬ-[m + 1]-Function₂ (ibump : V → V → V) :=
+instance ibump_definable' (Γ) : Γᴬ_[m + 1]-Function₂ (ibump : V → V → V) :=
   ibump_definable.of_sigmaOne
 
 end
@@ -432,11 +435,11 @@ below are supplied as **explicit composition terms** via the helpers here. -/
 
 /-- `fun v ↦ ibumpTable b (v i)` is `𝚺ᴬ₁`-definable (explicit composition, no search). -/
 private lemma def_ibumpTable {k} (b : V) (i : Fin k) :
-    𝚺ᴬ-[1].DefinableFunction (fun v : Fin k → V ↦ ibumpTable b (v i)) :=
+    𝚺ᴬ_[1].DefinableFunction (fun v : Fin k → V ↦ ibumpTable b (v i)) :=
   DefinableFunction₂.comp (F := ibumpTable) (DefinableFunction.const b) (DefinableFunction.var i)
 
 private lemma def_ibump {k} (b : V) (i : Fin k) :
-    𝚺ᴬ-[1].DefinableFunction (fun v : Fin k → V ↦ ibump b (v i)) :=
+    𝚺ᴬ_[1].DefinableFunction (fun v : Fin k → V ↦ ibump b (v i)) :=
   DefinableFunction₂.comp (F := ibump) (DefinableFunction.const b) (DefinableFunction.var i)
 
 @[simp] lemma ibumpTable_seq (b n : V) : Seq (ibumpTable b n) := by
@@ -843,7 +846,7 @@ instance igoodstein_defined : 𝚺ᴬ₁-Function₂ (igoodstein : V → V → V
 
 instance igoodstein_definable : 𝚺ᴬ₁-Function₂ (igoodstein : V → V → V) := igoodstein_defined.to_definable
 
-instance igoodstein_definable' (Γ) : Γᴬ-[m + 1]-Function₂ (igoodstein : V → V → V) :=
+instance igoodstein_definable' (Γ) : Γᴬ_[m + 1]-Function₂ (igoodstein : V → V → V) :=
   igoodstein_definable.of_sigmaOne
 
 end
