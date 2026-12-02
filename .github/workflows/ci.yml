@@ -141,35 +141,6 @@ jobs:
             exit 1
           fi
 
-  deploy:
-    name: Generate page
-    runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
-    needs:
-      - build
-      - check-references
-      - mk-all-check
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Download lean artifacts
-        uses: actions/download-artifact@v8
-        with:
-          name: lean-artifacts
-      - name: Copy from artifacts to pages
-        run: |
-          mkdir -p pages
-          cp "$GITHUB_WORKSPACE/import_graph.png" \
-             "$GITHUB_WORKSPACE/import_graph.pdf" \
-             "$GITHUB_WORKSPACE/import_graph.html" \
-             pages/
-
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: pages
-      - uses: actions/deploy-pages@v5
-        id: deployment
+  # No "Generate page" job on this fork: GitHub Pages is not enabled on gotrevor/goodstein-independence,
+  # so actions/deploy-pages failed on main pushes.  The canonical repo
+  # (FormalizedFormalLogic/goodstein-independence) keeps its own Pages deploy of the import graph.
