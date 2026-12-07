@@ -75,6 +75,15 @@ public import GoodsteinPA.ToMathlib.Ordinal.Bounds
 public import GoodsteinPA.ToMathlib.Ordinal.Epsilon0
 public import GoodsteinPA.ToMathlib.Ordinal.WellFoundedRank
 public import GoodsteinPA.WainerGeneral
+public import GoodsteinPA.WainerLower.Classification
+public import GoodsteinPA.WainerLower.Concat
+public import GoodsteinPA.WainerLower.FastGrowingGraph
+public import GoodsteinPA.WainerLower.FundBridge
+public import GoodsteinPA.WainerLower.InternalFund
+public import GoodsteinPA.WainerLower.Jump
+public import GoodsteinPA.WainerLower.Main
+public import GoodsteinPA.WainerLower.Progressive
+public import GoodsteinPA.WainerLower.Readoff
 public import GoodsteinPA.Zef2TC.Axm
 public import GoodsteinPA.Zef2TC.Basic
 public import GoodsteinPA.Zef2TC.CutStep
