@@ -23,7 +23,7 @@ at `ℕ` and `𝗣𝗔 ⊢ ∀n ∃y fgFormula o`.
 `fgTotal ⌜o⌝`.  Completeness turns "true in every model" into provability.  The read-off at `ℕ`
 (`Readoff.lean`) identifies the value.  No transfinite-induction axiom, no comparison of
 notations, and no extension of the language is used; normal form is not needed either (the
-hypothesis `o.NF` of the frozen statement is kept but unused).
+hypothesis `o.NF` of the statement is kept but unused).
 -/
 
 open scoped FFL.FirstOrder.Bounding
@@ -100,7 +100,7 @@ theorem fgGraph_total (o : ONote) (n : ℕ) :
   rw [← fgGraph_sound hy]
   exact hy
 
-/-- The frozen `↔`, both directions. -/
+/-- The graph characterization `↔`, both directions. -/
 theorem eval_fgFormula_nat (o : ONote) (n y : ℕ) :
     ℕ ⊧/![y, n] (fgFormula o) ↔ y = ONote.fastGrowing o n := by
   rw [eval_fgFormula (V := ℕ)]

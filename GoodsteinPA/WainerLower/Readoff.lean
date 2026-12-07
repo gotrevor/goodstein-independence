@@ -14,7 +14,7 @@ import Mathlib.Tactic.Lemma
 /-!
 # Reading `fgGraph` back at the standard model
 
-Step 6 of the route: the *soundness* half of the frozen statement.  A witness set for
+The *soundness* half of the read-off.  A witness set for
 `fgGraph (icode o) n y` at `ℕ` forces `y = ONote.fastGrowing o n`.
 
 Well-foundedness is used only here, and only externally: the recursion is Lean's, on `o : ONote`
