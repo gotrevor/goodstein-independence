@@ -26,6 +26,8 @@ Lean 4 formalizations of independence results over Peano Arithmetic, built on
 | --- | --- |
 | Goodstein's theorem is independent of PA (Kirby–Paris) | [`goodstein_independent`](GoodsteinPA/Statement.lean) |
 | Wainer's bound: a $\Pi_2$ sentence PA proves has witnesses eventually below some $f_\alpha$, $\alpha < \varepsilon_0$ | [`pa_provable_pi2_eventually_witnessed_below_fastGrowing`](GoodsteinPA/WainerGeneral.lean) |
+| Wainer's lower half: each $f_\alpha$, $\alpha < \varepsilon_0$, is PA-provably total | [`fastGrowing_provably_total`](GoodsteinPA/WainerLower/Main.lean) |
+| Wainer's classification: both halves together | [`wainer_classification`](GoodsteinPA/WainerLower/Classification.lean) |
 | PA does not prove that the hydra battle terminates (Kirby–Paris) | [`pa_not_proves_hydra`](GoodsteinPA/HydraEscape.lean) |
 | PA does not prove the Paris–Harrington principle | [`pa_not_proves_ph`](GoodsteinPA/PH/Main.lean) |
 | PA does not prove transfinite induction along Kreisel's $\Delta_1$ well-ordering of type $\omega$ | [`pa_not_proves_TI_kreisel`](GoodsteinPA/Kreisel/Statement.lean) |
